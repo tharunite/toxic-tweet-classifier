@@ -1,0 +1,197 @@
+[
+  {
+    "run": "majority",
+    "family": "classical baseline",
+    "accuracy": 0.7747014115092291,
+    "accuracy_ci": [
+      0.761400651465798,
+      0.7885450597176982
+    ],
+    "macro_f1": 0.2910166207810747,
+    "macro_f1_ci": [
+      0.288179996917861,
+      0.29392421712955935
+    ],
+    "weighted_f1": 0.6763529606752339,
+    "hate_precision": 0.0,
+    "hate_recall": 0.0,
+    "hate_f1": 0.0,
+    "offensive_recall": 1.0,
+    "neither_recall": 0.0,
+    "train_cost": "0.3s fit",
+    "paired_vs_best": {
+      "delta_macro_f1": -0.46127993864684824,
+      "ci95": [
+        -0.4870270924654258,
+        -0.43621161929090707
+      ],
+      "p_b_not_better": 1.0
+    }
+  },
+  {
+    "run": "tfidf_logreg",
+    "family": "classical baseline",
+    "accuracy": 0.8979370249728555,
+    "accuracy_ci": [
+      0.8887079261672095,
+      0.9082519001085776
+    ],
+    "macro_f1": 0.6973229776796068,
+    "macro_f1_ci": [
+      0.6711395106317795,
+      0.7245907186635646
+    ],
+    "weighted_f1": 0.8856649367884029,
+    "hate_precision": 0.6521739130434783,
+    "hate_recall": 0.21226415094339623,
+    "hate_f1": 0.32028469750889677,
+    "offensive_recall": 0.9656622284512965,
+    "neither_recall": 0.8203883495145631,
+    "train_cost": "1.0s fit",
+    "paired_vs_best": {
+      "delta_macro_f1": -0.054973581748316125,
+      "ci95": [
+        -0.0770517283194915,
+        -0.03390880643210931
+      ],
+      "p_b_not_better": 1.0
+    }
+  },
+  {
+    "run": "tfidf_logreg_balanced",
+    "family": "classical baseline",
+    "accuracy": 0.8764929424538545,
+    "accuracy_ci": [
+      0.8653637350705755,
+      0.8878935939196525
+    ],
+    "macro_f1": 0.7448424670356003,
+    "macro_f1_ci": [
+      0.7229645181329224,
+      0.7660964119191999
+    ],
+    "weighted_f1": 0.8831399209121702,
+    "hate_precision": 0.410958904109589,
+    "hate_recall": 0.5660377358490566,
+    "hate_f1": 0.47619047619047616,
+    "offensive_recall": 0.8871758934828311,
+    "neither_recall": 0.9336569579288025,
+    "train_cost": "0.7s fit",
+    "paired_vs_best": {
+      "delta_macro_f1": -0.007454092392322642,
+      "ci95": [
+        -0.024394313704156383,
+        0.009285406273723505
+      ],
+      "p_b_not_better": 0.805
+    }
+  },
+  {
+    "run": "tfidf_svm_balanced",
+    "family": "classical baseline",
+    "accuracy": 0.9014657980456026,
+    "accuracy_ci": [
+      0.8919652551574375,
+      0.9115092290988056
+    ],
+    "macro_f1": 0.752296559427923,
+    "macro_f1_ci": [
+      0.7275869541854607,
+      0.7776979207815061
+    ],
+    "weighted_f1": 0.89912749606384,
+    "hate_precision": 0.5240963855421686,
+    "hate_recall": 0.41037735849056606,
+    "hate_f1": 0.46031746031746035,
+    "offensive_recall": 0.9393833216538192,
+    "neither_recall": 0.8948220064724919,
+    "train_cost": "0.6s fit"
+  },
+  {
+    "run": "bert_tiny",
+    "family": "fine-tuned transformer",
+    "accuracy": 0.8992942453854506,
+    "accuracy_ci": [
+      0.8895222584147665,
+      0.9090662323561346
+    ],
+    "macro_f1": 0.6299752175563506,
+    "macro_f1_ci": [
+      0.6122996055235054,
+      0.6503365116148233
+    ],
+    "weighted_f1": 0.8796121817082213,
+    "hate_precision": 0.3142857142857143,
+    "hate_recall": 0.05188679245283019,
+    "hate_f1": 0.08906882591093118,
+    "offensive_recall": 0.960406447091801,
+    "neither_recall": 0.9077669902912622,
+    "train_cost": "4 epochs, ~35s/epoch",
+    "paired_vs_best": {
+      "delta_macro_f1": -0.1223213418715724,
+      "ci95": [
+        -0.14780175516090846,
+        -0.09525287887027638
+      ],
+      "p_b_not_better": 1.0
+    }
+  },
+  {
+    "run": "bert_tiny_balanced",
+    "family": "fine-tuned transformer",
+    "accuracy": 0.8121606948968513,
+    "accuracy_ci": [
+      0.7983170466883822,
+      0.8249185667752443
+    ],
+    "macro_f1": 0.6850695282138647,
+    "macro_f1_ci": [
+      0.666750504381457,
+      0.7025333248078065
+    ],
+    "weighted_f1": 0.8427799780854816,
+    "hate_precision": 0.2182410423452769,
+    "hate_recall": 0.6320754716981132,
+    "hate_f1": 0.324455205811138,
+    "offensive_recall": 0.8037841625788367,
+    "neither_recall": 0.912621359223301,
+    "train_cost": "4 epochs, ~34s/epoch",
+    "paired_vs_best": {
+      "delta_macro_f1": -0.06722703121405826,
+      "ci95": [
+        -0.08991996532480886,
+        -0.045935366415054996
+      ],
+      "p_b_not_better": 1.0
+    }
+  },
+  {
+    "run": "bert_tiny_balanced_lr3e4",
+    "family": "fine-tuned transformer",
+    "accuracy": 0.8588490770901195,
+    "accuracy_ci": [
+      0.8477130836047775,
+      0.8705211726384365
+    ],
+    "macro_f1": 0.7253042333350873,
+    "macro_f1_ci": [
+      0.7054470018885568,
+      0.7445036486536011
+    ],
+    "weighted_f1": 0.874746559805754,
+    "hate_precision": 0.29357798165137616,
+    "hate_recall": 0.6037735849056604,
+    "hate_f1": 0.3950617283950617,
+    "offensive_recall": 0.8703573931324456,
+    "neither_recall": 0.8932038834951457,
+    "train_cost": "5 epochs, ~33s/epoch",
+    "paired_vs_best": {
+      "delta_macro_f1": -0.02699232609283564,
+      "ci95": [
+        -0.05068214150714614,
+        -0.003252957582266362
+      ],
+      "p_b_not_better": 0.989
+    }
+  }
+]

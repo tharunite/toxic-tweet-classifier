@@ -1,0 +1,72 @@
+{
+  "run_name": "bert_tiny_balanced",
+  "family": "fine-tuned transformer",
+  "model": "prajjwal1/bert-tiny",
+  "params": 4386307,
+  "split_dir": "data/processed",
+  "max_epochs": 4,
+  "batch_size": 64,
+  "max_len": 48,
+  "lr": 0.0001,
+  "weight_decay": 0.01,
+  "warmup_frac": 0.1,
+  "class_weight": "balanced",
+  "class_weights_used": [
+    5.7817,
+    0.4302,
+    1.9895
+  ],
+  "seed": 42,
+  "selected_epoch": 3,
+  "model_selection": "best validation macro-F1",
+  "n_train": 17189,
+  "n_val": 3683,
+  "n_test": 3684,
+  "val_history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.9138,
+      "val_accuracy": 0.8355,
+      "val_macro_f1": 0.6712,
+      "val_hate_recall": 0.4198,
+      "seconds": 34.1
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.5949,
+      "val_accuracy": 0.8175,
+      "val_macro_f1": 0.6861,
+      "val_hate_recall": 0.5991,
+      "seconds": 68.1
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.5099,
+      "val_accuracy": 0.8232,
+      "val_macro_f1": 0.6954,
+      "val_hate_recall": 0.6368,
+      "seconds": 101.2
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.4635,
+      "val_accuracy": 0.8124,
+      "val_macro_f1": 0.6929,
+      "val_hate_recall": 0.684,
+      "seconds": 33.4
+    }
+  ],
+  "best_val_macro_f1": 0.6954,
+  "encode_seconds": 1.4,
+  "env": {
+    "python": "3.10.12",
+    "platform": "Linux-7.3.4-x86_64-with-glibc2.35",
+    "cpu_count": 1,
+    "generated_at_utc": "2026-12-14T11:15:44Z",
+    "numpy": "2.2.6",
+    "sklearn": "1.7.2",
+    "torch": "2.14.1+cpu",
+    "transformers": "4.57.6",
+    "pandas": "2.3.3"
+  }
+}

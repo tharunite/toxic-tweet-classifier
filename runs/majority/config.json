@@ -1,0 +1,26 @@
+{
+  "run_name": "majority",
+  "variant": "majority",
+  "family": "classical baseline",
+  "split_dir": "data/processed",
+  "seed": 42,
+  "C": 1.0,
+  "tuning_log": [],
+  "vectoriser": null,
+  "class_weight": null,
+  "n_train": 17189,
+  "n_val": 3683,
+  "n_test": 3684,
+  "fit_seconds": 0.3,
+  "env": {
+    "python": "3.10.12",
+    "platform": "Linux-7.3.4-x86_64-with-glibc2.35",
+    "cpu_count": 1,
+    "generated_at_utc": "2026-12-14T11:09:47Z",
+    "numpy": "2.2.6",
+    "sklearn": "1.7.2",
+    "torch": "2.14.1+cpu",
+    "transformers": "4.57.6",
+    "pandas": "2.3.3"
+  }
+}

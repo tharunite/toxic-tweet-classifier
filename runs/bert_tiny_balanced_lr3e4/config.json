@@ -1,0 +1,80 @@
+{
+  "run_name": "bert_tiny_balanced_lr3e4",
+  "family": "fine-tuned transformer",
+  "model": "prajjwal1/bert-tiny",
+  "params": 4386307,
+  "split_dir": "data/processed",
+  "max_epochs": 5,
+  "batch_size": 64,
+  "max_len": 48,
+  "lr": 0.0003,
+  "weight_decay": 0.01,
+  "warmup_frac": 0.1,
+  "class_weight": "balanced",
+  "class_weights_used": [
+    5.7817,
+    0.4302,
+    1.9895
+  ],
+  "seed": 42,
+  "selected_epoch": 5,
+  "model_selection": "best validation macro-F1",
+  "n_train": 17189,
+  "n_val": 3683,
+  "n_test": 3684,
+  "val_history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.7996,
+      "val_accuracy": 0.8265,
+      "val_macro_f1": 0.6978,
+      "val_hate_recall": 0.6226,
+      "seconds": 32.8
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.4791,
+      "val_accuracy": 0.861,
+      "val_macro_f1": 0.7229,
+      "val_hate_recall": 0.5566,
+      "seconds": 66.3
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.3783,
+      "val_accuracy": 0.8425,
+      "val_macro_f1": 0.7152,
+      "val_hate_recall": 0.6462,
+      "seconds": 100.2
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.2894,
+      "val_accuracy": 0.8626,
+      "val_macro_f1": 0.7265,
+      "val_hate_recall": 0.5708,
+      "seconds": 32.6
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.2322,
+      "val_accuracy": 0.8653,
+      "val_macro_f1": 0.7271,
+      "val_hate_recall": 0.5613,
+      "seconds": 65.5
+    }
+  ],
+  "best_val_macro_f1": 0.7271,
+  "encode_seconds": 1.4,
+  "env": {
+    "python": "3.10.12",
+    "platform": "Linux-7.3.4-x86_64-with-glibc2.35",
+    "cpu_count": 1,
+    "generated_at_utc": "2026-12-14T11:19:07Z",
+    "numpy": "2.2.6",
+    "sklearn": "1.7.2",
+    "torch": "2.14.1+cpu",
+    "transformers": "4.57.6",
+    "pandas": "2.3.3"
+  }
+}

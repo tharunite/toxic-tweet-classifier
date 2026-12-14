@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+
+# data is downloaded, not committed
+data/raw/
+data/processed/
+data/processed_leaky/
+
+# run artifacts that carry tweet text or model weights
+runs/*/predictions.csv
+runs/*/state.pt
+runs/*/best.pt
+runs/*/train.log
+
+# kept in git: metrics.json, config.json, val_metrics.json, test_metrics.json,
+# val_history.json, confusion matrices, comparison and error-analysis outputs
